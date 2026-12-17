@@ -1,6 +1,6 @@
 # DIMED — обновления ПО и тест-планов
 
-[Скачать последний релиз](https://github.com/vdiesel-dev/testplans/releases/latest)
+[Скачать последний релиз](https://github.com/vdiesel-dev/software_update_releases/releases/latest)
 
 Обновлятор DIMED загружает тест-планы вместе с программой. Для установки используйте обновлятор на стенде. Он выберет пакет по типу гидравлики и семейству баз.
 
